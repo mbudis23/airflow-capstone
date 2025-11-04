@@ -1,0 +1,57 @@
+.env
+.venv
+__pycache__/
+logs/
+standalone_admin_password.txt
+
+# === Kredensial & Konfigurasi ===
+# SANGAT PENTING: Jangan pernah membagikan file .env Anda!
+.env
+*.env
+
+# === Cache & Build Python ===
+# Folder cache yang dibuat otomatis oleh Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# === Virtual Environments ===
+# Abaikan folder virtual environment
+venv/
+env/
+.venv/
+
+# === File Lokal Instance Airflow ===
+# Database SQLite default Airflow
+airflow.db
+*.db
+
+# Log yang digenerasi oleh Airflow
+logs/
+
+# File PID (Process ID) saat Airflow berjalan
+airflow-*.pid
+*.pid
+
+# === IDE & Editor ===
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# === OS Specific ===
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# === Testing & Build ===
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
