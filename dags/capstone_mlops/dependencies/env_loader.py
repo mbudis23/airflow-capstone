@@ -1,3 +1,4 @@
+# dags/capstone_mlops/dependencies/env_loader.py
 import os
 from dotenv import load_dotenv
 
@@ -8,3 +9,4 @@ def load_postgre_uri() -> str:
     if not uri:
         raise ValueError("POSTGRE_URI not set or .env file not found")
     return uri
+
